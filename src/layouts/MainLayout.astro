@@ -1,0 +1,22 @@
+---
+import '../styles/global.css';
+
+const {
+  title = 'Landing Page Astro',
+  description = 'Website sederhana menggunakan Astro JS dan Tailwind CSS',
+} = Astro.props;
+---
+
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="description" content={description} />
+    <meta name="viewport" content="width=device-width" />
+    <meta name="generator" content={Astro.generator} />
+    <title>{title}</title>
+  </head>
+  <body>
+    <slot />
+  </body>
+</html>
